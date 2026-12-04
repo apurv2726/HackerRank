@@ -11,17 +11,26 @@
         "tier": "Beginner Level"
       },
       "PYTH06 - Which line of code will output the sum of 7 and 19 Hint There are two correct answers.": {
+        "category": "star1",
+        "date": "2026-12-04T21:22:00.906Z",
         "difficulty": "Difficulty: 650",
+        "displayText": "Difficulty: 650",
+        "rating": null,
+        "stars": "1★",
+        "tier": "Beginner Level"
+      },
+      "PYTHMCQ03 - Choose the correct option": {
+        "difficulty": "Difficulty: 550",
         "rating": null,
         "stars": "1★",
         "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Difficulty: 650",
-        "date": "2026-12-04T21:22:00.906Z"
+        "displayText": "Difficulty: 550",
+        "date": "2026-12-04T21:24:11.980Z"
       }
     },
-    "solved": 2,
-    "star1": 2,
+    "solved": 3,
+    "star1": 3,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
