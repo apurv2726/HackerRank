@@ -28,6 +28,15 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
+      "PYTH14 - Select one of the following options.": {
+        "category": "star1",
+        "date": "2026-12-04T21:29:58.478Z",
+        "difficulty": "Difficulty: 950",
+        "displayText": "Difficulty: 950",
+        "rating": null,
+        "stars": "1★",
+        "tier": "Beginner Level"
+      },
       "PYTHMCQ03 - Choose the correct option": {
         "category": "star1",
         "date": "2026-12-04T21:24:11.980Z",
@@ -55,18 +64,18 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
-      "PYTH14 - Select one of the following options.": {
-        "difficulty": "Difficulty: 950",
+      "PYTH18 - Select one of the options below.": {
+        "difficulty": "Difficulty: 420",
         "rating": null,
         "stars": "1★",
         "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Difficulty: 950",
-        "date": "2026-12-04T21:29:58.478Z"
+        "displayText": "Difficulty: 420",
+        "date": "2026-12-04T21:30:16.909Z"
       }
     },
-    "solved": 7,
-    "star1": 7,
+    "solved": 8,
+    "star1": 8,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
