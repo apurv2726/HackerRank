@@ -1,20 +1,29 @@
 {
   "codechef": {
-    "solved": 1,
-    "star1": 1,
-    "star2_3": 0,
-    "star4_5": 0,
-    "star6_7": 0,
     "shas": {
       "PYTH05 - Which line of code will output the string Hi": {
+        "category": "star1",
+        "date": "2026-12-04T21:21:47.578Z",
         "difficulty": "Difficulty: 420",
+        "displayText": "Difficulty: 420",
+        "rating": null,
+        "stars": "1★",
+        "tier": "Beginner Level"
+      },
+      "PYTH06 - Which line of code will output the sum of 7 and 19 Hint There are two correct answers.": {
+        "difficulty": "Difficulty: 650",
         "rating": null,
         "stars": "1★",
         "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Difficulty: 420",
-        "date": "2026-12-04T21:21:47.578Z"
+        "displayText": "Difficulty: 650",
+        "date": "2026-12-04T21:22:00.906Z"
       }
-    }
+    },
+    "solved": 2,
+    "star1": 2,
+    "star2_3": 0,
+    "star4_5": 0,
+    "star6_7": 0
   }
 }
