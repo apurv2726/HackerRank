@@ -37,6 +37,15 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
+      "PYTH18 - Select one of the options below.": {
+        "category": "star1",
+        "date": "2026-12-04T21:30:16.909Z",
+        "difficulty": "Difficulty: 420",
+        "displayText": "Difficulty: 420",
+        "rating": null,
+        "stars": "1★",
+        "tier": "Beginner Level"
+      },
       "PYTHMCQ03 - Choose the correct option": {
         "category": "star1",
         "date": "2026-12-04T21:24:11.980Z",
@@ -64,18 +73,18 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
-      "PYTH18 - Select one of the options below.": {
-        "difficulty": "Difficulty: 420",
+      "PYTH36S - PYTH36S": {
+        "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
-        "tier": "Beginner Level",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "Difficulty: 420",
-        "date": "2026-12-04T21:30:16.909Z"
+        "displayText": "Beginner",
+        "date": "2026-12-04T21:39:27.612Z"
       }
     },
-    "solved": 8,
-    "star1": 8,
+    "solved": 9,
+    "star1": 9,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
