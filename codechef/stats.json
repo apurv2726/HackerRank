@@ -20,17 +20,26 @@
         "tier": "Beginner Level"
       },
       "PYTHMCQ03 - Choose the correct option": {
+        "category": "star1",
+        "date": "2026-12-04T21:24:11.980Z",
+        "difficulty": "Difficulty: 550",
+        "displayText": "Difficulty: 550",
+        "rating": null,
+        "stars": "1★",
+        "tier": "Beginner Level"
+      },
+      "PYTHMCQ03 - Welcome to Discussion mode": {
         "difficulty": "Difficulty: 550",
         "rating": null,
         "stars": "1★",
         "tier": "Beginner Level",
         "category": "star1",
         "displayText": "Difficulty: 550",
-        "date": "2026-12-04T21:24:11.980Z"
+        "date": "2026-12-04T21:24:26.533Z"
       }
     },
-    "solved": 3,
-    "star1": 3,
+    "solved": 4,
+    "star1": 4,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
