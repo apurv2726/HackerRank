@@ -29,17 +29,26 @@
         "tier": "Beginner Level"
       },
       "PYTHMCQ03 - Welcome to Discussion mode": {
+        "category": "star1",
+        "date": "2026-12-04T21:24:26.533Z",
+        "difficulty": "Difficulty: 550",
+        "displayText": "Difficulty: 550",
+        "rating": null,
+        "stars": "1★",
+        "tier": "Beginner Level"
+      },
+      "PYTHMCQ04 - What will the following code output Select one of the following options.": {
         "difficulty": "Difficulty: 550",
         "rating": null,
         "stars": "1★",
         "tier": "Beginner Level",
         "category": "star1",
         "displayText": "Difficulty: 550",
-        "date": "2026-12-04T21:24:26.533Z"
+        "date": "2026-12-04T21:28:10.138Z"
       }
     },
-    "solved": 4,
-    "star1": 4,
+    "solved": 5,
+    "star1": 5,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
