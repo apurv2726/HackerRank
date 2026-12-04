@@ -1,0 +1,1 @@
+print("We need to understand", "how to print multiple output in a single line")
