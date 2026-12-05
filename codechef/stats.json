@@ -46,6 +46,15 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
+      "PYTH28 - Select one of the following options.": {
+        "category": "star1",
+        "date": "2026-12-05T07:35:29.924Z",
+        "difficulty": "Difficulty: 750",
+        "displayText": "Difficulty: 750",
+        "rating": null,
+        "stars": "1★",
+        "tier": "Beginner Level"
+      },
       "PYTH31 - PYTH31": {
         "category": "star1",
         "date": "2026-12-05T07:32:40.109Z",
@@ -127,18 +136,18 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
-      "PYTH28 - Select one of the following options.": {
-        "difficulty": "Difficulty: 750",
+      "PYTHCL25D - What is the output of the following code": {
+        "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
-        "tier": "Beginner Level",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "Difficulty: 750",
-        "date": "2026-12-05T07:35:29.924Z"
+        "displayText": "Beginner",
+        "date": "2026-12-05T07:42:33.297Z"
       }
     },
-    "solved": 15,
-    "star1": 15,
+    "solved": 16,
+    "star1": 16,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
