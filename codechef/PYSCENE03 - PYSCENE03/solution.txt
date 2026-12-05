@@ -1,0 +1,1 @@
+True because numerical equality ignores the difference and == compares the value
