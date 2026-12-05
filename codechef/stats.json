@@ -73,6 +73,15 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
+      "PYTH36 - Select one of the options below.": {
+        "category": "star1",
+        "date": "2026-12-05T07:34:22.856Z",
+        "difficulty": "Difficulty: 650",
+        "displayText": "Difficulty: 650",
+        "rating": null,
+        "stars": "1★",
+        "tier": "Beginner Level"
+      },
       "PYTH36S - PYTH36S": {
         "category": "star1",
         "date": "2026-12-04T21:39:27.612Z",
@@ -109,18 +118,18 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
-      "PYTH36 - Select one of the options below.": {
-        "difficulty": "Difficulty: 650",
+      "PYTH36S1 - PYTH36S1": {
+        "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
-        "tier": "Beginner Level",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "Difficulty: 650",
-        "date": "2026-12-05T07:34:22.856Z"
+        "displayText": "Beginner",
+        "date": "2026-12-05T07:34:56.052Z"
       }
     },
-    "solved": 13,
-    "star1": 13,
+    "solved": 14,
+    "star1": 14,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
