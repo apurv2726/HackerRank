@@ -208,6 +208,15 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
+      "PYTHCLOP16A - Choose the correct order in which the operations are performed.": {
+        "category": "star1",
+        "date": "2026-12-05T16:37:58.205Z",
+        "difficulty": "Difficulty: 750",
+        "displayText": "Difficulty: 750",
+        "rating": null,
+        "stars": "1★",
+        "tier": "Beginner Level"
+      },
       "PYTHMCQ03 - Choose the correct option": {
         "category": "star1",
         "date": "2026-12-04T21:24:11.980Z",
@@ -235,18 +244,18 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
-      "PYTHCLOP16A - Choose the correct order in which the operations are performed.": {
-        "difficulty": "Difficulty: 750",
+      "PYTHCLOP16B - Select one of the following options.": {
+        "difficulty": "Difficulty: 850",
         "rating": null,
         "stars": "1★",
         "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Difficulty: 750",
-        "date": "2026-12-05T16:37:58.205Z"
+        "displayText": "Difficulty: 850",
+        "date": "2026-12-05T16:39:16.507Z"
       }
     },
-    "solved": 27,
-    "star1": 27,
+    "solved": 28,
+    "star1": 28,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
