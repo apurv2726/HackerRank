@@ -127,6 +127,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "PYTHCL25F - PYTHCL25F": {
+        "category": "star1",
+        "date": "2026-12-05T07:53:27.056Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "PYTHMCQ03 - Choose the correct option": {
         "category": "star1",
         "date": "2026-12-04T21:24:11.980Z",
@@ -154,18 +163,18 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
-      "PYTHCL25F - PYTHCL25F": {
-        "difficulty": "Beginner",
+      "PYTHCLOP03 - Select the correct option.": {
+        "difficulty": "Difficulty: 550",
         "rating": null,
         "stars": "1★",
-        "tier": "1★ Beginner Level",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-05T07:53:27.056Z"
+        "displayText": "Difficulty: 550",
+        "date": "2026-12-05T11:17:45.106Z"
       }
     },
-    "solved": 18,
-    "star1": 18,
+    "solved": 19,
+    "star1": 19,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
