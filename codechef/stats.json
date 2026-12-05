@@ -145,6 +145,15 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
+      "PYTHCLOP04 - Select the correct option.": {
+        "category": "star1",
+        "date": "2026-12-05T11:17:56.681Z",
+        "difficulty": "Difficulty: 760",
+        "displayText": "Difficulty: 760",
+        "rating": null,
+        "stars": "1★",
+        "tier": "Beginner Level"
+      },
       "PYTHMCQ03 - Choose the correct option": {
         "category": "star1",
         "date": "2026-12-04T21:24:11.980Z",
@@ -172,18 +181,18 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
-      "PYTHCLOP04 - Select the correct option.": {
-        "difficulty": "Difficulty: 760",
+      "PYSCENE02 - PYSCENE02": {
+        "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
-        "tier": "Beginner Level",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "Difficulty: 760",
-        "date": "2026-12-05T11:17:56.681Z"
+        "displayText": "Beginner",
+        "date": "2026-12-05T11:25:46.975Z"
       }
     },
-    "solved": 20,
-    "star1": 20,
+    "solved": 21,
+    "star1": 21,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
