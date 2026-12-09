@@ -217,6 +217,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "PYTHCL42A - PYTHCL42A": {
+        "category": "star1",
+        "date": "2026-12-09T20:30:19.156Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "PYTHCL42MCQA - Select one of the following options.": {
         "category": "star1",
         "date": "2026-12-09T20:30:12.357Z",
@@ -316,18 +325,18 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
-      "PYTHCL42A - PYTHCL42A": {
-        "difficulty": "Beginner",
+      "PYTHCL42MCQC - Select one of the following options.": {
+        "difficulty": "Difficulty: 850",
         "rating": null,
         "stars": "1★",
-        "tier": "1★ Beginner Level",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-09T20:30:19.156Z"
+        "displayText": "Difficulty: 850",
+        "date": "2026-12-09T20:38:31.732Z"
       }
     },
-    "solved": 36,
-    "star1": 36,
+    "solved": 37,
+    "star1": 37,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
